@@ -1,0 +1,18 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Local editor and operating-system files
+.DS_Store
+.vscode/
+.idea/
+
+# Generated SQLite databases and logs
+*.sqlite
+*.sqlite3
+*.db
+*.log
